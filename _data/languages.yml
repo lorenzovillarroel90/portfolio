@@ -24,6 +24,7 @@ en:
   interaction: Mobile interaction design
   research: Co-authored a study comparing the Android and iOS versions of a university app, presented at HCI International 2013.
   publication: View publication
+  release_research: First-author paper at ICSE 2016, co-authored with Gabriele Bavota, Barbara Russo, Rocco Oliveto, and Massimiliano Di Penta. It introduces CLAP, which groups and prioritizes app-store reviews to help plan mobile releases.
   journal: TECHNICAL JOURNAL
   journal_intro: Notes on software architecture, testing, game engines, and applied AI.
   open_journal: Open the journal
@@ -56,6 +57,7 @@ es:
   interaction: Diseño de interacción móvil
   research: Coautor de un estudio comparativo sobre una app universitaria para Android e iOS, presentado en HCI International 2013.
   publication: Ver publicación
+  release_research: Primer autor de este trabajo de ICSE 2016 junto a Gabriele Bavota, Barbara Russo, Rocco Oliveto y Massimiliano Di Penta. Presenta CLAP, un método que agrupa y prioriza reseñas de usuarios para planificar versiones de apps móviles.
   journal: CUADERNO TÉCNICO
   journal_intro: Notas sobre arquitectura de software, pruebas, motores de juego e IA aplicada al desarrollo.
   open_journal: Abrir el cuaderno
