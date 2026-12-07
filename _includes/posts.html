@@ -1,0 +1,9 @@
+{% if site.posts.size > 0 %}
+<ol class="post-list">
+  {% for post in site.posts limit:include.limit %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}</li>
+  {% endfor %}
+</ol>
+{% else %}
+<p class="empty-note">Aún no hay artículos publicados.</p>
+{% endif %}

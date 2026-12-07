@@ -1,0 +1,35 @@
+- name: Gem Bastion TD
+  type: JUEGO · IPHONE
+  description: Defensa de torres en la que las gemas que no conservas se convierten en rocas. Con ellas diseñas el laberinto por el que avanzan las oleadas.
+  icon: /assets/icons/gem-bastion.jpg
+  url: https://apps.apple.com/es/app/gem-bastion-td/id6832470115
+  link: App Store
+- name: LogicSweep
+  type: JUEGO · IOS
+  description: Un buscaminas con tableros que se pueden resolver por lógica, sin tener que adivinar.
+  icon: /assets/icons/logicsweep.jpg
+  url: https://apps.apple.com/es/app/logicsweep-buscaminas/id6761668127
+  link: App Store
+- name: Pitagorin
+  type: EDUCACIÓN · IOS
+  description: Juegos cortos de cálculo mental para practicar matemáticas a distintos ritmos.
+  icon: /assets/icons/pitagorin.jpg
+  url: https://apps.apple.com/es/app/pitagorin-matematicas/id6756659468
+  link: App Store
+- name: Rayfold
+  type: PUZLE · IOS
+  description: Puzles de óptica en los que colocas espejos para dirigir haces de luz.
+  icon: /assets/icons/rayfold.jpg
+  url: https://apps.apple.com/es/app/id6812989257
+  link: App Store
+- name: Reedwake
+  type: JUEGO · IOS
+  description: Una aventura fluvial de precisión y ritmo, con rutas que puedes ensayar antes de lanzarte.
+  icon: /assets/icons/reedwake.jpg
+  url: https://apps.apple.com/es/app/id6819999218
+  link: App Store
+- name: Warcraft III en iOS
+  type: EXPERIMENTO · SWIFT
+  description: Proyecto de fans, no oficial, para explorar un motor nativo en Swift, controles táctiles y la fidelidad del movimiento de unidades.
+  url: https://www.youtube.com/watch?v=xUW4r8NZHPY
+  link: Ver demostración
