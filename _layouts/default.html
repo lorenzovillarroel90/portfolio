@@ -42,6 +42,8 @@
   {% endif %}
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/motion.css' | relative_url }}">
+  {% if page.translation == 'home' %}<script defer src="{{ '/assets/motion.js' | relative_url }}"></script>{% endif %}
 </head>
 <body>
   <a class="skip" href="#contenido">{{ labels.skip }}</a>

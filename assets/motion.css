@@ -1,0 +1,44 @@
+.route-arrival { opacity: 0; transform-box: fill-box; transform-origin: center; }
+
+@keyframes rise-in {
+  from { opacity: .7; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes draw-route {
+  from { stroke-dashoffset: 100; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes route-arrival {
+  from { opacity: .75; transform: scale(1); }
+  to { opacity: 0; transform: scale(2.2); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy > * { animation: rise-in .52s cubic-bezier(.2, .75, .3, 1) both; }
+  .hero-copy > h1 { animation-delay: 65ms; }
+  .hero-copy > .lede { animation-delay: 120ms; }
+  .hero-copy > .intro { animation-delay: 160ms; }
+  .hero-copy > .links { animation-delay: 205ms; }
+  .hero-art { animation: rise-in .72s cubic-bezier(.2, .75, .3, 1) both; }
+  .route-trace {
+    stroke-dasharray: 100;
+    animation: draw-route 1.35s cubic-bezier(.45, .05, .25, 1) 175ms both;
+  }
+  .route-arrival { animation: route-arrival .68s ease-out 1.47s both; }
+  .button, .language-switch a, .text-link { transition: background-color .18s, color .18s; }
+  .button > span { transition: transform .2s ease-out; }
+
+  @media (hover: hover) and (pointer: fine) {
+    .card { transition: transform .2s ease-out, border-color .2s, box-shadow .2s; }
+    .card:hover, .card:focus-within {
+      transform: translateY(-4px);
+      border-color: var(--lime);
+      box-shadow: 0 .4rem 1rem #0003;
+    }
+    .featured:hover, .featured:focus-within { border-color: #839d48; }
+    .button:hover > span, .button:focus-visible > span { transform: translateX(3px); }
+    .hero .button:hover > span, .hero .button:focus-visible > span { transform: translateY(3px); }
+  }
+}
