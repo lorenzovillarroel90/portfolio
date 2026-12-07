@@ -29,16 +29,13 @@ Para el piloto de detección tomé dos fragmentos de tests de la revisión `e71d
 Este diff real viene de una **prueba de reparación aparte**. Muestra los fallos introducidos en la copia y cómo se corrigieron. No cambió ninguna llamada al juego ni ninguna aserción.
 
 ```diff
-@@ -7,5 +7,6 @@
-     func testPoisonTicksBetweenAttacksAndCreditsDamage() throws {
+@@ -8 +8 @@
 -        // Setup
 +        // Given
-         let engine = try createSUTAndDependencies(towers: [.basic(.emerald, .chipped)])
+@@ -10,0 +11 @@
 +        // When
-         engine.tick(0.1)
-@@ -24,2 +25,3 @@
+@@ -24,0 +26 @@
 +        // Then
-         #expect(afterLaunch.shots.map(\.targetID) == [1])
 ```
 
 El test original completo muestra la diferencia entre comprobar la estructura y verificar el comportamiento. El linter comprueba dónde va `Then`. Las aserciones verifican que, tras restaurar la partida, el veneno haga daño y la baja se le atribuya a la torre correcta.

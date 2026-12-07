@@ -29,16 +29,13 @@ For the detection pilot, I took two test excerpts from LogicAtelier revision `e7
 This actual diff is from a **separate repair run**. It shows what was wrong in the seeded copy, and what the fix changes. No game calls or assertions changed.
 
 ```diff
-@@ -7,5 +7,6 @@
-     func testPoisonTicksBetweenAttacksAndCreditsDamage() throws {
+@@ -8 +8 @@
 -        // Setup
 +        // Given
-         let engine = try createSUTAndDependencies(towers: [.basic(.emerald, .chipped)])
+@@ -10,0 +11 @@
 +        // When
-         engine.tick(0.1)
-@@ -24,2 +25,3 @@
+@@ -24,0 +26 @@
 +        // Then
-         #expect(afterLaunch.shots.map(\.targetID) == [1])
 ```
 
 The full original test below shows the difference between enforcing the structure and verifying the behavior. A linter checks where `Then` belongs. The assertions check that the restored game applies the poison damage and credits the kill to the right tower.
