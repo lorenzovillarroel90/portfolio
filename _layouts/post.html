@@ -1,9 +1,11 @@
 ---
 layout: default
 ---
+{% assign locale = page.lang | default: 'en' %}
+{% assign labels = site.data.languages[locale] %}
 <article class="section wrap article">
-  <a class="text-link" href="{{ '/articulos/' | relative_url }}"><span aria-hidden="true">←</span> Todos los artículos</a>
-  <p class="eyebrow post-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time></p>
+  <a class="text-link" href="{{ labels.archive | relative_url }}"><span aria-hidden="true">←</span> {{ labels.all_articles }}</a>
+  <p class="eyebrow post-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: labels.date_format }}</time></p>
   <h1>{{ page.title | escape }}</h1>
   {% if page.description %}<p class="lede">{{ page.description | escape }}</p>{% endif %}
   <div class="prose">{{ content }}</div>

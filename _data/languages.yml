@@ -1,0 +1,64 @@
+en:
+  home: /
+  archive: /articles/
+  description: iOS development, indie games, and notes on software and artificial intelligence.
+  skip: Skip to content
+  navigation: Main navigation
+  language: Language
+  projects: Projects
+  experience: Experience
+  articles: Articles
+  role: iOS engineering · Madrid
+  eyebrow: SOFTWARE ENGINEERING · MADRID
+  lede: iOS development, indie games, and AI for software engineering.
+  intro: I work at eDreams ODIGEO. Outside work, I design and ship my own apps and experiment with game engines, testing, and tools for coding agents.
+  view_projects: View projects
+  plate: SWIFT · GAMES · AI
+  portfolio: 01 / PORTFOLIO
+  selected: Selected projects
+  projects_intro: Apps you can try and experiments in development.
+  career: 02 / CAREER
+  edreams: iOS software development in the travel industry.
+  profile: Professional profile
+  upm: Computer Engineering. I helped build and publish the FI-UPM app.
+  interaction: Mobile interaction design
+  research: Co-authored a study comparing the Android and iOS versions of a university app, presented at HCI International 2013.
+  publication: View publication
+  journal: TECHNICAL JOURNAL
+  journal_intro: Notes on software architecture, testing, game engines, and applied AI.
+  open_journal: Open the journal
+  empty: No articles published yet.
+  all_articles: All articles
+  date_format: "%Y-%m-%d"
+es:
+  home: /es/
+  archive: /es/articulos/
+  description: Ingeniería iOS, juegos independientes y notas sobre software e inteligencia artificial.
+  skip: Saltar al contenido
+  navigation: Principal
+  language: Idioma
+  projects: Proyectos
+  experience: Experiencia
+  articles: Artículos
+  role: Ingeniería iOS · Madrid
+  eyebrow: INGENIERÍA DE SOFTWARE · MADRID
+  lede: Desarrollo iOS, juegos independientes e IA aplicada al desarrollo de software.
+  intro: Trabajo en eDreams ODIGEO. Fuera del trabajo, diseño y publico mis propias apps y experimento con motores de juego, pruebas y herramientas para agentes de código.
+  view_projects: Ver proyectos
+  plate: SWIFT · JUEGOS · IA
+  portfolio: 01 / PORTFOLIO
+  selected: Proyectos seleccionados
+  projects_intro: Apps que puedes probar y experimentos en desarrollo.
+  career: 02 / TRAYECTORIA
+  edreams: Desarrollo de software iOS en el sector de viajes.
+  profile: Perfil profesional
+  upm: Ingeniería Informática. Participé en el desarrollo y publicación de la app FI-UPM.
+  interaction: Diseño de interacción móvil
+  research: Coautor de un estudio comparativo sobre una app universitaria para Android e iOS, presentado en HCI International 2013.
+  publication: Ver publicación
+  journal: CUADERNO TÉCNICO
+  journal_intro: Notas sobre arquitectura de software, pruebas, motores de juego e IA aplicada al desarrollo.
+  open_journal: Abrir el cuaderno
+  empty: Aún no hay artículos publicados.
+  all_articles: Todos los artículos
+  date_format: "%d/%m/%Y"

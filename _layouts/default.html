@@ -1,32 +1,67 @@
+{% assign locale = page.lang | default: 'en' -%}
+{% assign labels = site.data.languages[locale] -%}
+{% assign en_path = site.data.languages.en.home -%}
+{% assign es_path = site.data.languages.es.home -%}
+{% assign paired = true -%}
+{% if page.translation == 'archive' -%}
+  {% assign en_path = site.data.languages.en.archive -%}
+  {% assign es_path = site.data.languages.es.archive -%}
+{% elsif page.layout == 'post' -%}
+  {% assign paired = false -%}
+  {% assign en_path = site.data.languages.en.archive -%}
+  {% assign es_path = site.data.languages.es.archive -%}
+  {% if locale == 'en' -%}{% assign en_path = page.url -%}{% else -%}{% assign es_path = page.url -%}{% endif -%}
+  {% if page.translation_key -%}
+    {% assign translations = site.posts | where: 'translation_key', page.translation_key -%}
+    {% for translation in translations -%}
+      {% if translation.lang == 'en' and locale == 'es' -%}
+        {% assign en_path = translation.url -%}{% assign paired = true -%}
+      {% elsif translation.lang == 'es' and locale == 'en' -%}
+        {% assign es_path = translation.url -%}{% assign paired = true -%}
+      {% endif -%}
+    {% endfor -%}
+  {% endif -%}
+{% endif -%}
 <!doctype html>
-<html lang="es">
+<html lang="{{ locale }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
-  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="description" content="{{ page.description | default: labels.description | escape }}">
   <meta name="theme-color" content="#111a16">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
-  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:description" content="{{ page.description | default: labels.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if paired %}
+  <link rel="alternate" hreflang="en" href="{{ en_path | absolute_url }}">
+  <link rel="alternate" hreflang="es" href="{{ es_path | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en_path | absolute_url }}">
+  {% endif %}
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>
-  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <a class="skip" href="#contenido">{{ labels.skip }}</a>
   <header class="top wrap">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Lorenzo Villarroel Pérez, inicio"><span aria-hidden="true">LV</span> Lorenzo Villarroel</a>
-    <nav aria-label="Principal">
-      <a href="{{ '/' | relative_url }}#proyectos">Proyectos</a>
-      <a href="{{ '/' | relative_url }}#experiencia">Experiencia</a>
-      <a href="{{ '/articulos/' | relative_url }}">Artículos</a>
-    </nav>
+    <a class="brand" href="{{ labels.home | relative_url }}" aria-label="Lorenzo Villarroel Pérez"><span aria-hidden="true">LV</span> Lorenzo Villarroel</a>
+    <div class="top-actions">
+      <nav aria-label="{{ labels.navigation }}">
+        <a href="{{ labels.home | relative_url }}#proyectos">{{ labels.projects }}</a>
+        <a href="{{ labels.home | relative_url }}#experiencia">{{ labels.experience }}</a>
+        <a href="{{ labels.archive | relative_url }}">{{ labels.articles }}</a>
+      </nav>
+      <nav class="language-switch" aria-label="{{ labels.language }}">
+        <a lang="en" hreflang="en" aria-label="English" href="{{ en_path | relative_url }}"{% if locale == 'en' %} aria-current="page"{% endif %}>EN</a>
+        <a lang="es" hreflang="es" aria-label="Español" href="{{ es_path | relative_url }}"{% if locale == 'es' %} aria-current="page"{% endif %}>ES</a>
+      </nav>
+    </div>
   </header>
   <main id="contenido" tabindex="-1">{{ content }}</main>
   <footer class="footer wrap">
-    <div><strong>Lorenzo Villarroel Pérez</strong><br><span>Ingeniería iOS · Madrid</span></div>
+    <div><strong>Lorenzo Villarroel Pérez</strong><br><span>{{ labels.role }}</span></div>
     <div><a href="https://github.com/lorenzovillarroel90">GitHub</a><a href="https://www.linkedin.com/in/lorenzovillarroel">LinkedIn</a></div>
   </footer>
 </body>

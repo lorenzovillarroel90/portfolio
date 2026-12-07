@@ -1,0 +1,8 @@
+{% assign locale = page.lang | default: 'en' %}
+{% assign labels = site.data.languages[locale] %}
+<section class="section archive wrap" aria-labelledby="archive-title">
+  <p class="eyebrow">{{ labels.journal }}</p>
+  <h1 id="archive-title">{{ labels.articles }}<span>.</span></h1>
+  <p class="lede">{{ labels.journal_intro }}</p>
+  {% include posts.html locale=locale %}
+</section>

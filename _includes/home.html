@@ -1,0 +1,50 @@
+{% assign locale = page.lang | default: 'en' %}
+{% assign labels = site.data.languages[locale] %}
+<section class="hero wrap" aria-labelledby="nombre">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="dot"></span> {{ labels.eyebrow }}</p>
+    <h1 id="nombre">Lorenzo<br>Villarroel Pérez<span>.</span></h1>
+    <p class="lede">{{ labels.lede }}</p>
+    <p class="intro">{{ labels.intro }}</p>
+    <div class="links"><a class="button" href="#proyectos">{{ labels.view_projects }} <span aria-hidden="true">↓</span></a><a class="text-link" href="https://www.linkedin.com/in/lorenzovillarroel">LinkedIn <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="plate-kicker"><span>LV / PORTFOLIO</span><span>01</span></div>
+    <svg viewBox="0 0 360 218" fill="none" focusable="false">
+      <path d="M37 73h268M37 107h268M37 141h268M77 36v149m40-149v149m40-149v149m40-149v149m40-149v149m40-149v149" stroke="#1c1e19" stroke-opacity=".20"/>
+      <path d="M53 152h64V69h79v47h63V59h46" stroke="#22241e" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="53" cy="152" r="7" fill="#22241e"/><circle cx="305" cy="59" r="9" fill="#22241e"/>
+      <path d="M117 60l9 9-9 9-9-9 9-9ZM196 107l9 9-9 9-9-9 9-9Z" fill="#f3eedb" stroke="#22241e" stroke-width="2"/>
+      <path d="M77 175h160" stroke="#22241e" stroke-opacity=".25" stroke-dasharray="3 5"/>
+    </svg>
+    <div class="plate-kicker"><span>{{ labels.plate }}</span><span>↗</span></div>
+  </div>
+</section>
+<section class="section wrap" id="proyectos" aria-labelledby="proyectos-heading">
+  <div class="section-head"><p class="eyebrow">{{ labels.portfolio }}</p><h2 id="proyectos-heading">{{ labels.selected }}</h2><p>{{ labels.projects_intro }}</p></div>
+  <div class="projects">
+    {% for project in site.data.projects %}
+    {% assign copy = project[locale] %}
+    <article class="card{% if forloop.first %} featured{% endif %}">
+      {% if project.icon %}<img class="app-icon" src="{{ project.icon | relative_url }}" alt="" width="56" height="56" loading="lazy">{% else %}<span class="project-mark" aria-hidden="true">↗</span>{% endif %}
+      <p class="card-type">{{ copy.type }}</p>
+      <h3>{{ copy.name }}</h3>
+      <p>{{ copy.description }}</p>
+      <a class="text-link" href="{{ copy.url }}" aria-label="{{ copy.link }}: {{ copy.name }}">{{ copy.link }} <span aria-hidden="true">↗</span></a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+<section class="section wrap experience" id="experiencia" aria-labelledby="experiencia-heading">
+  <div class="section-head"><p class="eyebrow">{{ labels.career }}</p><h2 id="experiencia-heading">{{ labels.experience }}</h2></div>
+  <div class="experience-list">
+    <article><h3>eDreams ODIGEO</h3><p>{{ labels.edreams }}</p><a class="text-link" href="https://www.linkedin.com/in/lorenzovillarroel">{{ labels.profile }} <span aria-hidden="true">↗</span></a></article>
+    <article><h3>Universidad Politécnica de Madrid</h3><p>{{ labels.upm }}</p></article>
+    <article><h3>{{ labels.interaction }}</h3><p>{{ labels.research }}</p><a class="text-link" href="https://dblp.org/rec/conf/hci/BareaFV13">{{ labels.publication }} <span aria-hidden="true">↗</span></a></article>
+  </div>
+</section>
+<section class="section wrap journal" aria-labelledby="articulos-heading">
+  <div class="section-head"><p class="eyebrow">03 / {{ labels.journal }}</p><h2 id="articulos-heading">{{ labels.articles }}</h2><p>{{ labels.journal_intro }}</p></div>
+  {% include posts.html limit=3 locale=locale %}
+  <a class="button secondary" href="{{ labels.archive | relative_url }}">{{ labels.open_journal }} <span aria-hidden="true">→</span></a>
+</section>

@@ -20,6 +20,10 @@ a:focus-visible { outline: 3px solid var(--lime); outline-offset: 4px; }
 .wrap { width: min(1120px, calc(100% - 3.5rem)); margin-inline: auto; }
 .top, .footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.15rem; }
 .top { border-bottom: 1px solid var(--line); }
+.top-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem 1.15rem; }
+.language-switch { gap: .2rem; padding: .18rem; border: 1px solid var(--line); border-radius: .4rem; }
+.language-switch a { display: inline-flex; align-items: center; min-height: 2rem; padding: 0 .45rem; border-radius: .25rem; font-size: .79rem; font-weight: 700; }
+.language-switch a[aria-current] { color: var(--ink); background: var(--lime); }
 .brand { display: inline-flex; align-items: center; gap: .65rem; font-weight: 700; text-decoration: none; }
 .brand span { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: .45rem; color: var(--ink); background: var(--lime); font-size: .82rem; }
 nav, .footer > div:last-child { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; }

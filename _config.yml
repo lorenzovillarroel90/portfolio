@@ -1,10 +1,10 @@
 title: Lorenzo Villarroel Pérez
-description: Ingeniería iOS, juegos independientes y notas sobre software e inteligencia artificial.
+description: iOS development, indie games, and notes on software and artificial intelligence.
 url: https://lorenzovillarroel90.github.io
 baseurl: /portfolio
-lang: es
+lang: en
 timezone: Europe/Madrid
-permalink: /articulos/:title/
+permalink: /articles/:title/
 markdown: kramdown
 exclude:
   - AGENTS.md

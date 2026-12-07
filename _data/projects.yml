@@ -1,35 +1,77 @@
-- name: Gem Bastion TD
-  type: JUEGO · IPHONE
-  description: Defensa de torres en la que las gemas que no conservas se convierten en rocas. Con ellas diseñas el laberinto por el que avanzan las oleadas.
-  icon: /assets/icons/gem-bastion.jpg
-  url: https://apps.apple.com/es/app/gem-bastion-td/id6832470115
-  link: App Store
-- name: LogicSweep
-  type: JUEGO · IOS
-  description: Un buscaminas con tableros que se pueden resolver por lógica, sin tener que adivinar.
-  icon: /assets/icons/logicsweep.jpg
-  url: https://apps.apple.com/es/app/logicsweep-buscaminas/id6761668127
-  link: App Store
-- name: Pitagorin
-  type: EDUCACIÓN · IOS
-  description: Juegos cortos de cálculo mental para practicar matemáticas a distintos ritmos.
-  icon: /assets/icons/pitagorin.jpg
-  url: https://apps.apple.com/es/app/pitagorin-matematicas/id6756659468
-  link: App Store
-- name: Rayfold
-  type: PUZLE · IOS
-  description: Puzles de óptica en los que colocas espejos para dirigir haces de luz.
-  icon: /assets/icons/rayfold.jpg
-  url: https://apps.apple.com/es/app/id6812989257
-  link: App Store
-- name: Reedwake
-  type: JUEGO · IOS
-  description: Una aventura fluvial de precisión y ritmo, con rutas que puedes ensayar antes de lanzarte.
-  icon: /assets/icons/reedwake.jpg
-  url: https://apps.apple.com/es/app/id6819999218
-  link: App Store
-- name: Warcraft III en iOS
-  type: EXPERIMENTO · SWIFT
-  description: Proyecto de fans, no oficial, para explorar un motor nativo en Swift, controles táctiles y la fidelidad del movimiento de unidades.
-  url: https://www.youtube.com/watch?v=xUW4r8NZHPY
-  link: Ver demostración
+- icon: /assets/icons/gem-bastion.jpg
+  en:
+    name: Gem Bastion TD
+    type: GAME · IPHONE
+    description: A tower defense game where the gems you leave behind become rocks. Use those rocks to build the maze that incoming waves have to navigate.
+    url: https://apps.apple.com/app/id6832470115
+    link: App Store
+  es:
+    name: Gem Bastion TD
+    type: JUEGO · IPHONE
+    description: Defensa de torres en la que las gemas que no conservas se convierten en rocas. Con ellas diseñas el laberinto por el que avanzan las oleadas.
+    url: https://apps.apple.com/es/app/gem-bastion-td/id6832470115
+    link: App Store
+- icon: /assets/icons/logicsweep.jpg
+  en:
+    name: LogicSweep
+    type: GAME · IOS
+    description: Minesweeper with boards you can solve by deduction, without having to guess.
+    url: https://apps.apple.com/app/id6761668127
+    link: App Store
+  es:
+    name: LogicSweep
+    type: JUEGO · IOS
+    description: Un buscaminas con tableros que se pueden resolver por lógica, sin tener que adivinar.
+    url: https://apps.apple.com/es/app/logicsweep-buscaminas/id6761668127
+    link: App Store
+- icon: /assets/icons/pitagorin.jpg
+  en:
+    name: Pitagorin
+    type: EDUCATION · IOS
+    description: Short mental arithmetic games for practising maths at your own pace.
+    url: https://apps.apple.com/app/id6756659468
+    link: App Store
+  es:
+    name: Pitagorin
+    type: EDUCACIÓN · IOS
+    description: Juegos cortos de cálculo mental para practicar matemáticas a distintos ritmos.
+    url: https://apps.apple.com/es/app/pitagorin-matematicas/id6756659468
+    link: App Store
+- icon: /assets/icons/rayfold.jpg
+  en:
+    name: Rayfold
+    type: PUZZLE · IOS
+    description: Optics puzzles where you place mirrors to guide beams of light.
+    url: https://apps.apple.com/app/id6812989257
+    link: App Store
+  es:
+    name: Rayfold
+    type: PUZLE · IOS
+    description: Puzles de óptica en los que colocas espejos para dirigir haces de luz.
+    url: https://apps.apple.com/es/app/id6812989257
+    link: App Store
+- icon: /assets/icons/reedwake.jpg
+  en:
+    name: Reedwake
+    type: GAME · IOS
+    description: A river adventure about timing and precision, with routes you can rehearse before setting out.
+    url: https://apps.apple.com/app/id6819999218
+    link: App Store
+  es:
+    name: Reedwake
+    type: JUEGO · IOS
+    description: Una aventura fluvial de precisión y ritmo, con rutas que puedes ensayar antes de lanzarte.
+    url: https://apps.apple.com/es/app/id6819999218
+    link: App Store
+- en:
+    name: Warcraft III on iOS
+    type: EXPERIMENT · SWIFT
+    description: An unofficial fan project exploring a native Swift engine, touch controls, and faithful unit movement.
+    url: https://www.youtube.com/watch?v=xUW4r8NZHPY
+    link: Watch the demo
+  es:
+    name: Warcraft III en iOS
+    type: EXPERIMENTO · SWIFT
+    description: Proyecto de fans, no oficial, para explorar un motor nativo en Swift, controles táctiles y la fidelidad del movimiento de unidades.
+    url: https://www.youtube.com/watch?v=xUW4r8NZHPY
+    link: Ver demostración

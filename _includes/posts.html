@@ -1,9 +1,11 @@
-{% if site.posts.size > 0 %}
+{% assign labels = site.data.languages[include.locale] %}
+{% assign localized_posts = site.posts | where: "lang", include.locale %}
+{% if localized_posts.size > 0 %}
 <ol class="post-list">
-  {% for post in site.posts limit:include.limit %}
-  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}</li>
+  {% for post in localized_posts limit:include.limit %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}</li>
   {% endfor %}
 </ol>
 {% else %}
-<p class="empty-note">Aún no hay artículos publicados.</p>
+<p class="empty-note">{{ labels.empty }}</p>
 {% endif %}
