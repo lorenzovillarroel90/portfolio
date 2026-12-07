@@ -1,0 +1,13 @@
+task,condition,repeat,input_tokens,cached_input_tokens,output_tokens,total_tokens,verification
+mock,manual,1,54736,36352,537,55273,pass
+mock,manual,2,55256,40832,577,55833,pass
+mock,manual,3,54740,40832,529,55269,pass
+mock,tool,1,36067,22272,87,36154,pass
+mock,tool,2,36086,18048,104,36190,pass
+mock,tool,3,36087,23552,104,36191,pass
+audit,review,1,54536,23040,139,54675,pass
+audit,review,2,54534,39808,139,54673,pass
+audit,review,3,54479,39808,148,54627,pass
+audit,local,1,0,0,0,0,pass
+audit,local,2,0,0,0,0,pass
+audit,local,3,0,0,0,0,pass
